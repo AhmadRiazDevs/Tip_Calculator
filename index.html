@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="1.css">
+    <title>Tip Calculator</title>
+</head>
+<body>
+    <div class="center">
+        <div class="card">
+            <h1>Tip Calculator</h1>
+
+            <h2>Total Amount:</h2>
+            <input type="number" id="bill" placeholder="Enter bill amount...">
+            <small id="billHint" class="hint" style="display: none;"></small>
+
+            <h2>Number of Waiters:</h2>
+            <input type="number" id="waiters" placeholder="Enter no. of waiters...">
+            <small id="waitersHint" class="hint" style="display: none;"></small>
+
+            <div class="buttons">
+                <button id="btn1">5% Tip</button>
+                <button id="btn2">7% Tip</button>
+                <button id="btn3">10% Tip</button>
+                <button id="btn4">15% Tip</button>
+                <button id="btn5">20% Tip</button>
+                <button id="custom">Custom Tip</button>
+            </div>
+            
+            <input type="number" id="customInput" placeholder="Enter amount..." style="display: none;">
+            
+            <div id="result" class="result">
+                <p>Enter bill amount and number of waiters</p>
+            </div>
+            
+            <div class="button-group">
+                <button id="reset">Reset</button>
+                <button id="historyBtn">Show History</button>
+            </div>
+            
+            <div id="history" class="history" style="display: none;">
+                <p>No history yet</p>
+                <button id="clearHistoryBtn">Clear History</button>
+            </div>
+            
+        </div>
+       
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
